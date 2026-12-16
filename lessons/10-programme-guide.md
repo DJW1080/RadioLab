@@ -25,4 +25,16 @@ for (const show of data.shows) {
 
 Serve the directory locally with `python3 -m http.server 8080 --bind 127.0.0.1` so `fetch()` can load JSON.
 
-**Test:** Both shows appear. **Remix:** Add a third show and display the station time zone. **Important:** This is a display only; it does not start audio automatically.
+**Test:** Both shows appear. **Remix:** Add a third show and display the station time zone. This is a display only; it does not start audio automatically.
+
+## ✅ Part 2 completed code check
+
+Compare your result with the [complete Part 2 local station example](../checkpoints/part-2/index.html), its [Node.js API](../checkpoints/part-2/server.mjs), and the [Part 2 target preview](../docs/previews/part-2.svg).
+
+From the repository root:
+
+```sh
+node checkpoints/part-2/server.mjs
+```
+
+Open `http://<scrubbed-url-domain>/%60 and use Refresh. Follow the [Part 2 verification checklist](../checkpoints/README.md#part-2-after-lesson-10). This is training data, not a claimed live stream.
