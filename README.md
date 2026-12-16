@@ -4,15 +4,13 @@
 
 Build the station pictured in our [design brief](docs/finished-station.md), one working stage at a time. RadioLab is a separate educational project inspired by [L8Nite TX](https://<scrubbed-url-domain>/DJW1080/L8NiteTX). All show names, tracks, timing and artwork in the target design are illustrative mock content, not a live broadcast.
 
-## What you'll build
+## See the finished design
 
-- A midnight-blue and cyan radio website with a studio atmosphere, large cover art, track details, controls and audio visualisation.
-- A local station with a programme guide, recent-track history, live status and a protected control room.
-- A safely deployed, responsive listening site, with an accompanying build course.
+**[Open the runnable visual demo](demo/index.html)** and follow the **[build-along map](docs/build-along.md)** to reproduce its layout. The demo includes a quiet locally generated test tone, not a real radio feed. To run locally, from the repository root use `python3 -m http.server 8080 --bind 127.0.0.1` and open `/demo/` on localhost.
 
 ## Stage previews
 
-These are **illustrative SVG design checkpoints**, not captured screenshots of running software. The finished design reference is described in [the design brief](docs/finished-station.md). Actual screenshots should be captured and substituted as each stage is implemented and tested.
+These are **illustrative SVG design checkpoints**, not captured screenshots of running software. Real screenshots should replace them after each stage is built and tested.
 
 ### Part 1: Build the player
 ![Part 1 target preview](docs/previews/part-1.svg)
@@ -23,7 +21,7 @@ These are **illustrative SVG design checkpoints**, not captured screenshots of r
 4. [Dancing Frequencies](lessons/04-dancing-frequencies.md)
 5. [Now Playing](lessons/05-now-playing.md)
 
-**Checkpoint:** A responsive player with artwork, now-playing text, controls and a visualiser. Local audio is enough for this stage.
+**Checkpoint:** Responsive player with artwork, metadata, controls and visualiser. Local audio is sufficient.
 
 ### Part 2: Build the station
 ![Part 2 target preview](docs/previews/part-2.svg)
@@ -34,7 +32,7 @@ These are **illustrative SVG design checkpoints**, not captured screenshots of r
 9. [You're On Air](lessons/09-youre-on-air.md)
 10. [The Programme Guide](lessons/10-programme-guide.md)
 
-**Checkpoint:** The same player gains a real local stream, schedule, recently played list and a separate local studio interface.
+**Checkpoint:** Same player with local stream, schedule, history and separate local studio.
 
 ### Part 3: Go live
 ![Part 3 target preview](docs/previews/part-3.svg)
@@ -45,10 +43,10 @@ These are **illustrative SVG design checkpoints**, not captured screenshots of r
 14. [Keep It Running](lessons/14-keep-it-running.md)
 15. [Release Your Station](lessons/15-release-your-station.md)
 
-**Checkpoint:** A safely deployed listening site that follows the finished design, with public player and protected studio. The final station should be independently tested, not assumed production-ready from these lessons alone.
+**Checkpoint:** Responsive listening site, HTTPS, protected studio and verified recovery.
 
-## Design-first learning
+## Learn by building
 
-Each part builds on the previous one. Keep the HTML structure and theme consistent rather than restarting the interface. Work in a local copy, use your own or licensed recordings, and keep credentials out of Git. Read the [design specification and acceptance checks](docs/finished-station.md) before beginning.
+Keep one evolving project, test each stage, and compare it to the preview. Use original or properly licensed audio, keep credentials out of Git and keep all exercises isolated from live broadcast services. The [finished-station specification](docs/finished-station.md) defines the design and acceptance checks.
 
 Created by Dean John Weiniger.
